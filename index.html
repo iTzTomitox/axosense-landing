@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AxoSense — Productos que acompañan cada forma de sentir</title>
+  <meta name="description" content="AxoSense crea productos funcionales y amigables para niños y jóvenes con neurodivergencia, y para las familias que los acompañan cada día." />
+  <link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#inicio" class="brand" aria-label="AxoSense — Inicio">
+        <img src="assets/img/logo-horizontal.svg" alt="AxoSense" class="brand__logo" width="196" height="56" />
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="btn btn--primary btn--sm nav__cta-mobile">Sumate</a>
+      </nav>
+      <a href="#contacto" class="btn btn--primary btn--sm nav__cta">Sumate</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="pill">DISEÑO PARA MENTES ÚNICAS</span>
+          <h1 class="hero__title">Productos que acompañan cada forma de sentir</h1>
+          <p class="hero__lead">AxoSense crea productos funcionales y amigables para niños y jóvenes con neurodivergencia, y para las familias que los acompañan cada día.</p>
+          <div class="hero__ctas">
+            <a href="#productos" class="btn btn--primary">Ver productos</a>
+            <a href="#nosotros" class="btn btn--outline">Conocé la marca</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/img/hero-auriculares.jpg" alt="Auriculares AxoSense blancos y rosas sobre un soporte de madera" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos -->
+    <section class="productos" id="productos">
+      <img src="assets/img/bg-productos.svg" alt="" class="productos__bg" aria-hidden="true" />
+      <div class="container productos__inner">
+        <div class="section-head">
+          <p class="eyebrow">PRODUCTOS DESTACADOS</p>
+          <h2 class="section-title section-title--780">Pensados para acompañar, no para corregir</h2>
+          <p class="section-lead section-lead--640">Cada producto combina funcionalidad real con un diseño amigable y expresivo.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__media">
+              <img src="assets/img/hero-auriculares.jpg" alt="Auriculares con cancelación AxoSense" class="img-cover" />
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__cat">AURICULARES</p>
+              <h3 class="product-card__title">Auriculares con cancelación</h3>
+              <p class="product-card__desc">Reducen los estímulos sonoros para crear un espacio de calma en cualquier lugar.</p>
+              <div class="product-card__row">
+                <span class="product-card__price">$89.900</span>
+                <a href="#" class="product-card__more">Ver más →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img src="assets/img/producto-tablero.jpg" alt="Tablero de rutinas visual con pictogramas" class="img-tablero" />
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__cat">RUTINAS</p>
+              <h3 class="product-card__title">Tablero de rutinas visual</h3>
+              <p class="product-card__desc">Pictogramas magnéticos para organizar el día y dar previsibilidad y autonomía.</p>
+              <div class="product-card__row">
+                <span class="product-card__price">$34.900</span>
+                <a href="#" class="product-card__more">Ver más →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img src="assets/img/producto-estuche.jpg" alt="Estuche de comunicación AxoSense con tarjetas" class="img-estuche" />
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__cat">COMUNICACIÓN</p>
+              <h3 class="product-card__title">Estuche de comunicación</h3>
+              <p class="product-card__desc">Tarjetas portátiles para expresar necesidades y emociones donde sea.</p>
+              <div class="product-card__row">
+                <span class="product-card__price">$27.900</span>
+                <a href="#" class="product-card__more">Ver más →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <a href="#" class="btn btn--outline">Ver catálogo completo</a>
+      </div>
+    </section>
+
+    <!-- Sobre el axolote -->
+    <section class="about" id="nosotros">
+      <div class="container about__inner">
+        <div class="about__media">
+          <img src="assets/img/axolote-espacio.jpg" alt="Espacio sensorial con el logo de AxoSense en la pared" />
+        </div>
+        <div class="about__text">
+          <p class="eyebrow eyebrow--red">NUESTRA INSPIRACIÓN</p>
+          <h2 class="section-title about__title">Fuertes, auténticos y siempre ellos mismos</h2>
+          <p class="about__lead">El axolote nunca deja de sonreír y conserva su esencia durante toda su vida. Por eso es el corazón de AxoSense: representa la resiliencia, la autenticidad y la aceptación de uno mismo.</p>
+          <ul class="points">
+            <li class="point">
+              <img src="assets/img/bullet.svg" alt="" width="11" height="17" />
+              <div>
+                <p class="point__title">Resiliencia</p>
+                <p class="point__desc">Su capacidad de regenerarse nos recuerda que cada chico avanza a su propio ritmo.</p>
+              </div>
+            </li>
+            <li class="point">
+              <img src="assets/img/bullet.svg" alt="" width="11" height="17" />
+              <div>
+                <p class="point__title">Esencia juvenil</p>
+                <p class="point__desc">Conserva rasgos jóvenes toda su vida: autenticidad sin presiones.</p>
+              </div>
+            </li>
+            <li class="point">
+              <img src="assets/img/bullet.svg" alt="" width="11" height="17" />
+              <div>
+                <p class="point__title">Empatía</p>
+                <p class="point__desc">Su sonrisa genera una conexión cercana y tranquila con los más chicos.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="beneficios">
+      <img src="assets/img/bg-beneficios.svg" alt="" class="beneficios__bg" aria-hidden="true" />
+      <div class="container beneficios__inner">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">POR QUÉ AXOSENSE</p>
+          <h2 class="section-title section-title--780">Funcionalidad y calidez, en el mismo lugar</h2>
+          <p class="section-lead section-lead--640 section-lead--16">Diseñamos cada producto junto a familias y profesionales, cuidando tanto la utilidad como la experiencia.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit">
+            <div class="benefit__chip"><img src="assets/img/icon-check.svg" alt="" class="ic ic--check" /></div>
+            <h3 class="benefit__title">Funcional de verdad</h3>
+            <p class="benefit__desc">Pensado para resolver necesidades reales del día a día, no para corregir.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit__chip"><img src="assets/img/icon-smile.svg" alt="" class="ic ic--smile" /></div>
+            <h3 class="benefit__title">Diseño amigable</h3>
+            <p class="benefit__desc">Una estética cálida y expresiva que los chicos eligen y quieren usar.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit__chip"><img src="assets/img/icon-infinito.svg" alt="" class="ic ic--inf" /></div>
+            <h3 class="benefit__title">Inclusivo</h3>
+            <p class="benefit__desc">Para cualquier género y para distintas formas de sentir, aprender y comunicar.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit__chip"><img src="assets/img/icon-corazon.svg" alt="" class="ic ic--heart" /></div>
+            <h3 class="benefit__title">Acompaña a la familia</h3>
+            <p class="benefit__desc">Recursos que también sostienen a quienes cuidan y acompañan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonios">
+      <div class="container testimonios__inner">
+        <div class="section-head">
+          <p class="eyebrow">TESTIMONIOS</p>
+          <h2 class="section-title section-title--760">Historias de familias que ya nos eligen</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <span class="testimonial__quote" aria-hidden="true">“</span>
+            <blockquote>Los auriculares cambiaron nuestras salidas. Mi hijo por fin disfruta ir al supermercado sin saturarse.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Carla M.</span>
+              <span class="testimonial__role">Mamá de Bruno (7)</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <span class="testimonial__quote" aria-hidden="true">“</span>
+            <blockquote>El tablero de rutinas le dio independencia en las mañanas. Ahora sabe qué viene después y se anticipa.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Diego R.</span>
+              <span class="testimonial__role">Papá de Mía (9)</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <span class="testimonial__quote" aria-hidden="true">“</span>
+            <blockquote>Por fin encontramos productos lindos y útiles a la vez. Se nota el cuidado en cada detalle.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Flor T.</span>
+              <span class="testimonial__role">Mamá de Tomi (6)</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contacto">
+      <img src="assets/img/bg-newsletter.svg" alt="" class="newsletter__bg" aria-hidden="true" />
+      <div class="container newsletter__inner">
+        <p class="eyebrow eyebrow--pink">SUMATE A LA COMUNIDAD</p>
+        <h2 class="newsletter__title">Novedades, recursos y lanzamientos para acompañar mejor</h2>
+        <p class="newsletter__lead">Dejanos tu mail y recibí guías, descuentos y novedades pensadas para las familias.</p>
+        <form class="subscribe" id="subscribe" novalidate>
+          <label for="email" class="sr-only">Tu email</label>
+          <input type="email" id="email" name="email" placeholder="Tu email" autocomplete="email" required />
+          <button type="submit" class="btn btn--primary">Quiero novedades</button>
+        </form>
+        <p class="newsletter__note" id="subscribeNote" aria-live="polite">Sin spam. Podés darte de baja cuando quieras.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/logo-horizontal-white.svg" alt="AxoSense" class="footer__logo" width="193" height="55" />
+          <p class="footer__desc">Productos funcionales y amigables para niños y jóvenes con neurodivergencia, y para sus familias.</p>
+          <div class="social">
+            <a href="#" aria-label="Instagram"><img src="assets/img/icon-instagram.svg" alt="" width="20" height="20" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/img/icon-linkedin.svg" alt="" width="23" height="20" /></a>
+          </div>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <p class="footer__head">Productos</p>
+            <a href="#">Auriculares</a>
+            <a href="#">Tablero de rutinas</a>
+            <a href="#">Estuche de comunicación</a>
+            <a href="#">Planner</a>
+          </div>
+          <div class="footer__col">
+            <p class="footer__head">Marca</p>
+            <a href="#">Nosotros</a>
+            <a href="#">El axolote</a>
+            <a href="#">Comunidad</a>
+          </div>
+          <div class="footer__col">
+            <p class="footer__head">Ayuda</p>
+            <a href="#">Contacto</a>
+            <a href="#">Envíos</a>
+            <a href="#">Preguntas frecuentes</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <p>© 2026 AxoSense · Proyecto académico — Diseño Gráfico I</p>
+        <p>Hecho con cuidado en Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
