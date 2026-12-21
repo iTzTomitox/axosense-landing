@@ -2,6 +2,8 @@
 
 Landing de AxoSense hecha a partir del diseño en Figma (frame desktop de 1440px), con una versión responsive para tablet y mobile.
 
+🔗 **Sitio en vivo:** https://itztomitox.github.io/axosense-landing/
+
 ## Estructura
 
 ```
