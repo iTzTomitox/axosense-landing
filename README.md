@@ -4,6 +4,21 @@ Landing de AxoSense hecha a partir del diseño en Figma (frame desktop de 1440px
 
 🔗 **Sitio en vivo:** https://itztomitox.github.io/axosense-landing/
 
+## ¿De qué se trata?
+
+**AxoSense** es una marca (proyecto académico de Diseño Gráfico I) que crea productos funcionales y amigables para **niños y jóvenes con neurodivergencia** y para las familias que los acompañan. La idea central es *acompañar, no corregir*: productos útiles en el día a día, con una estética cálida que los chicos quieran usar.
+
+El nombre y la mascota vienen del **axolote**, un animal que conserva sus rasgos jóvenes toda la vida, puede regenerarse y siempre parece sonreír. Para la marca representa la **resiliencia**, la **autenticidad** y la **aceptación de uno mismo**.
+
+La landing presenta la marca y está organizada en estas secciones:
+
+- **Hero:** propuesta de valor ("Productos que acompañan cada forma de sentir") y accesos a productos y a la marca.
+- **Productos destacados:** auriculares con cancelación de ruido, tablero de rutinas visual con pictogramas y estuche de comunicación con tarjetas.
+- **Nuestra inspiración:** por qué el axolote es el corazón de AxoSense.
+- **Por qué AxoSense:** sus cuatro pilares: funcional, amigable, inclusivo y pensado también para la familia.
+- **Testimonios:** experiencias de familias que usan los productos.
+- **Newsletter:** suscripción para recibir guías, novedades y descuentos.
+
 ## Estructura
 
 ```
